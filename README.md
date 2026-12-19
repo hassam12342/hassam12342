@@ -43,3 +43,4 @@ I believe in continuous learning and improving my programming skills through pra
 ## 🎯 My Goal
 
 To become a skilled AI & Machine Learning Engineer by building practical projects and continuously improving my technical skills.
+- 💼 LinkedIn: [Hassam Waseem](https://www.linkedin.com/in/hassam-waseem)
