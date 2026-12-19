@@ -1,11 +1,5 @@
 # Hi, I'm Muhammad Hassam 👋
-
-### Aspiring AI & Machine Learning Engineer
-
-🎓 BS Computer Science Student at Virtual University of Pakistan.
-
-💻 Currently learning Python and exploring Artificial Intelligence and Machine Learning.
-
+BS Computer Science Student | Aspiring AI & Machine Learning Engineer | Python Learner | Virtual University of Pakistan
 ### 🛠️ Technical Skills
 - Python (Basic)
 - C Language
