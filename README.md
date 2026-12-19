@@ -24,3 +24,22 @@ I believe in continuous learning and improving my programming skills through pra
 
 ### 📫 Connect With Me
 - GitHub: https://github.com/hassam12342
+- ## 🛠️ Technical Skills
+
+- Python (Basic)
+- C
+- C++
+- HTML
+- CSS
+- SQL
+
+## 📚 Currently Learning
+
+- Python Programming
+- Mathematics for Machine Learning
+- Artificial Intelligence
+- Machine Learning
+
+## 🎯 My Goal
+
+To become a skilled AI & Machine Learning Engineer by building practical projects and continuously improving my technical skills.
