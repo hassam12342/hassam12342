@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Muhammad Hassam 👋
 
-<!--
-**hassam12342/hassam12342** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI & Machine Learning Engineer
 
-Here are some ideas to get you started:
+🎓 BS Computer Science Student at Virtual University of Pakistan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently learning Python and exploring Artificial Intelligence and Machine Learning.
+
+### 🛠️ Technical Skills
+- Python (Basic)
+- C Language
+- C++
+- HTML & CSS
+- SQL (Learning)
+
+### 🎯 Current Goals
+- Strengthen Python programming.
+- Learn Mathematics for Machine Learning.
+- Explore Data Science.
+- Build practical Machine Learning projects.
+
+### 📚 Learning Journey
+I believe in continuous learning and improving my programming skills through practical projects.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/hassam12342
